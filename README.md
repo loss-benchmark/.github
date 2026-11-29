@@ -2,4 +2,4 @@
 
 ## MLinPL 2026 Conference Poster
 
-<img src="poster.png" alt="Podgląd plakatu" width="50%">
+<img src="poster.png" alt="Poster" width="50%">
